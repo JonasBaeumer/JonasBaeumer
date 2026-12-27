@@ -1,7 +1,7 @@
 Hi 👋 My name is Jonas
 =============================
 
-Information Systems Student (M.Sc) @Technical University Munich, UC Berkeley
+Information Systems Student (M.Sc) @Technical University Munich, UC Berkele
 ---------------------------------------------------------------
 
 <p align="center">
